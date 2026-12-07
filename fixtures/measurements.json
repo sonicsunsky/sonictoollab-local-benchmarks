@@ -1,0 +1,105 @@
+{
+  "observedAt": "2026-11-18T06:51:02.34Z",
+  "browser": "157.0.8103.79",
+  "records": [
+    {
+      "mode": "Automatic (recommended)",
+      "quality": null,
+      "input": "gradient.jpg",
+      "inputBytes": 78266,
+      "inputSha256": "a201fa2bbae7257d7d7559f29b05f512bd3db83bd922abc2da099fa142d7797c",
+      "output": "auto-gradient.jpg",
+      "outputBytes": 24837,
+      "outputSha256": "4417e776e768c20de8b7934aa0c5dfbeb6c9c1ca87d1726c93746342e5b3bc50",
+      "originalRetained": false
+    },
+    {
+      "mode": "Automatic (recommended)",
+      "quality": null,
+      "input": "transparent.png",
+      "inputBytes": 2995,
+      "inputSha256": "2adc39e7492735dabbf0a85c5846f4a03732d6c2856ce6bce72dfd630576fc75",
+      "output": "auto-transparent.png",
+      "outputBytes": 226,
+      "outputSha256": "63b008eb47264c8850342fa3bf052ee7fdf1d5c9db8facd40a8db1639eaa645c",
+      "originalRetained": false
+    },
+    {
+      "mode": "Automatic (recommended)",
+      "quality": null,
+      "input": "already-small.jpg",
+      "inputBytes": 769,
+      "inputSha256": "e3a599a768bcbe3b21bddd26e1c2d02570f4d691ab54a8543c178914bc40346a",
+      "output": "auto-already-small.jpg",
+      "outputBytes": 769,
+      "outputSha256": "e3a599a768bcbe3b21bddd26e1c2d02570f4d691ab54a8543c178914bc40346a",
+      "originalRetained": true
+    },
+    {
+      "mode": "High-quality lossy",
+      "quality": 80,
+      "input": "gradient.jpg",
+      "inputBytes": 78266,
+      "inputSha256": "a201fa2bbae7257d7d7559f29b05f512bd3db83bd922abc2da099fa142d7797c",
+      "output": "quality80-gradient.jpg",
+      "outputBytes": 22076,
+      "outputSha256": "ec703d08711a3916365cb46ba63ae0beb7bee3365f978723ea83f5d8898c1944",
+      "originalRetained": false
+    },
+    {
+      "mode": "High-quality lossy",
+      "quality": 80,
+      "input": "transparent.png",
+      "inputBytes": 2995,
+      "inputSha256": "2adc39e7492735dabbf0a85c5846f4a03732d6c2856ce6bce72dfd630576fc75",
+      "output": "quality80-transparent.png",
+      "outputBytes": 226,
+      "outputSha256": "63b008eb47264c8850342fa3bf052ee7fdf1d5c9db8facd40a8db1639eaa645c",
+      "originalRetained": false
+    },
+    {
+      "mode": "High-quality lossy",
+      "quality": 80,
+      "input": "already-small.jpg",
+      "inputBytes": 769,
+      "inputSha256": "e3a599a768bcbe3b21bddd26e1c2d02570f4d691ab54a8543c178914bc40346a",
+      "output": "quality80-already-small.jpg",
+      "outputBytes": 769,
+      "outputSha256": "e3a599a768bcbe3b21bddd26e1c2d02570f4d691ab54a8543c178914bc40346a",
+      "originalRetained": true
+    },
+    {
+      "mode": "Strict lossless",
+      "quality": null,
+      "input": "gradient.jpg",
+      "inputBytes": 78266,
+      "inputSha256": "a201fa2bbae7257d7d7559f29b05f512bd3db83bd922abc2da099fa142d7797c",
+      "output": "lossless-gradient.jpg",
+      "outputBytes": 78266,
+      "outputSha256": "a201fa2bbae7257d7d7559f29b05f512bd3db83bd922abc2da099fa142d7797c",
+      "originalRetained": true
+    },
+    {
+      "mode": "Strict lossless",
+      "quality": null,
+      "input": "transparent.png",
+      "inputBytes": 2995,
+      "inputSha256": "2adc39e7492735dabbf0a85c5846f4a03732d6c2856ce6bce72dfd630576fc75",
+      "output": "lossless-transparent.png",
+      "outputBytes": 998,
+      "outputSha256": "e96314b8101d57798103f113f3034fc96787558c31fd9f4e64b9df858102a603",
+      "originalRetained": false
+    },
+    {
+      "mode": "Strict lossless",
+      "quality": null,
+      "input": "already-small.jpg",
+      "inputBytes": 769,
+      "inputSha256": "e3a599a768bcbe3b21bddd26e1c2d02570f4d691ab54a8543c178914bc40346a",
+      "output": "lossless-already-small.jpg",
+      "outputBytes": 769,
+      "outputSha256": "e3a599a768bcbe3b21bddd26e1c2d02570f4d691ab54a8543c178914bc40346a",
+      "originalRetained": true
+    }
+  ]
+}
